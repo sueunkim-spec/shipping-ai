@@ -1,4 +1,5 @@
 streamlit
 pymupdf
+opencv-python-headless
 rapidocr-onnxruntime
 pandas
